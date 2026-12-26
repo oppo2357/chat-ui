@@ -38,6 +38,9 @@ OPENAI_API_KEY=hf_************************
 | Ollama (with OpenAI-compatible bridge)        | `http://127.0.0.1:11434/v1`        | `OPENAI_API_KEY=ollama`                                                 |
 | OpenRouter                                    | `https://openrouter.ai/api/v1`     | `OPENAI_API_KEY=sk-or-v1-...`                                           |
 | Poe                                           | `https://api.poe.com/v1`           | `OPENAI_API_KEY=pk_...`                                                 |
+| Morse                                         | `https://inference.trymorse.ai/v1` | `OPENAI_API_KEY=<your-morse-key>`                                       |
+
+For Morse, select `google/gemma-4-26b-a4b-uncensored` or another ID from the [live model list](https://inference.trymorse.ai/v1/models). Set `OPENAI_API_KEY` to your Morse key before starting Chat UI so it doesn’t fall back to `HF_TOKEN`.
 
 Check the root [`.env` template](./.env) for the full list of optional variables you can override.
 
